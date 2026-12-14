@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" fill="none">
+  <rect width="640" height="520" rx="28" fill="#F2F5F9"/>
+  <circle cx="320" cy="248" r="118" fill="#E4EBF3"/>
+  <rect x="273" y="126" width="94" height="182" rx="18" fill="#12345A"/>
+  <rect x="281" y="139" width="78" height="154" rx="11" fill="#EAF0F6"/>
+  <circle cx="320" cy="299" r="4" fill="#9AAABD"/>
+  <text x="320" y="378" text-anchor="middle" fill="#64748B" font-family="Arial, sans-serif" font-size="18">KHANG MOBILE</text>
+</svg>
