@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "6ae4586304a24fb69624f4b9"
+  },
+  "name": "iPhone 18 Pro 256GB",
+  "image": "images/iphone-18-pro-01.webp",
+  "brand": "Iphone",
+  "price": 38690000,
+  "ngaycapnhat": {
+    "$date": "2026-10-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae4586304a24fb69624f4ba"
+  },
+  "name": "Xiaomi POCO F9 Ultra 5G 12GB 256GB",
+  "image": "images/xiaomi-poco-f9-ultra-red.webp",
+  "brand": "Xiaomi",
+  "price": 29990000,
+  "ngaycapnhat": {
+    "$date": "2026-10-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae4586304a24fb69624f4bb"
+  },
+  "name": "Samsung Galaxy S26 Ultra 5G 12GB 256GB",
+  "image": "images/samsung-galaxy-s26-ultra-11.webp",
+  "brand": "Xiaomi",
+  "price": 40990000,
+  "ngaycapnhat": {
+    "$date": "2026-10-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae4586304a24fb69624f4bc"
+  },
+  "name": "HONOR 600S 5G 6GB 128GB",
+  "image": "images/honor-600s-gold.webp",
+  "brand": "Honor Device",
+  "price": 10490000,
+  "ngaycapnhat": {
+    "$date": "2026-10-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae4586304a24fb69624f4bd"
+  },
+  "name": "HONOR X9d 5G 12GB 512GB",
+  "image": "images/dien-thoai-honor-x9d-2_1.webp",
+  "brand": "Honor Device",
+  "price": 14490000,
+  "ngaycapnhat": {
+    "$date": "2026-10-30T00:00:00.000Z"
+  }
+}]

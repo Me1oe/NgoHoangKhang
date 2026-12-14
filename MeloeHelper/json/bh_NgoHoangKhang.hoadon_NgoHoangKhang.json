@@ -1,0 +1,45 @@
+[{
+  "_id": {
+    "$oid": "6ae45b8fdaddc583a3b8a903"
+  },
+  "tenkh": "Nguyễn Văn A",
+  "ngayhd": {
+    "$date": "2026-10-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae45b8fdaddc583a3b8a904"
+  },
+  "tenkh": "Trần Thị B",
+  "ngayhd": {
+    "$date": "2026-08-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae45b8fdaddc583a3b8a905"
+  },
+  "tenkh": "Đỗ Thị C",
+  "ngayhd": {
+    "$date": "2026-09-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae45b8fdaddc583a3b8a906"
+  },
+  "tenkh": "Trương Văn D",
+  "ngayhd": {
+    "$date": "2026-01-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae45b8fdaddc583a3b8a907"
+  },
+  "tenkh": "Bùi D",
+  "ngayhd": {
+    "$date": "2026-02-13T00:00:00.000Z"
+  }
+}]

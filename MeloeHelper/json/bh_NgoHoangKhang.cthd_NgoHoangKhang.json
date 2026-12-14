@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "6ae45b8fdaddc583a3b8a911"
+  },
+  "_idhoadon": {
+    "$oid": "6ae45b8fdaddc583a3b8a903"
+  },
+  "_idhanghoa": {
+    "$oid": "6ae4586304a24fb69624f4b9"
+  },
+  "soluong": 2
+},
+{
+  "_id": {
+    "$oid": "6ae45b8fdaddc583a3b8a912"
+  },
+  "_idhoadon": {
+    "$oid": "6ae45b8fdaddc583a3b8a903"
+  },
+  "_idhanghoa": {
+    "$oid": "6ae4586304a24fb69624f4ba"
+  },
+  "soluong": 1
+},
+{
+  "_id": {
+    "$oid": "6ae45b8fdaddc583a3b8a913"
+  },
+  "_idhoadon": {
+    "$oid": "6ae45b8fdaddc583a3b8a904"
+  },
+  "_idhanghoa": {
+    "$oid": "6ae4586304a24fb69624f4bb"
+  },
+  "soluong": 1
+},
+{
+  "_id": {
+    "$oid": "6ae45b8fdaddc583a3b8a914"
+  },
+  "_idhoadon": {
+    "$oid": "6ae45b8fdaddc583a3b8a905"
+  },
+  "_idhanghoa": {
+    "$oid": "6ae4586304a24fb69624f4bc"
+  },
+  "soluong": 3
+},
+{
+  "_id": {
+    "$oid": "6ae45b8fdaddc583a3b8a915"
+  },
+  "_idhoadon": {
+    "$oid": "6ae45b8fdaddc583a3b8a906"
+  },
+  "_idhanghoa": {
+    "$oid": "6ae4586304a24fb69624f4bd"
+  },
+  "soluong": 2
+}]
