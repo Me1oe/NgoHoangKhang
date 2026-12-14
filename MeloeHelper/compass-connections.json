@@ -1,0 +1,24 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "4d14d9b4-a2a3-400d-9e39-47db46321dbe",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1796916994792"
+        }
+      },
+      "favorite": {
+        "name": "MeloeTestData"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {}
+      }
+    }
+  ]
+}

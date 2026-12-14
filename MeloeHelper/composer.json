@@ -1,0 +1,6 @@
+{
+    "require": {
+        "mongodb/mongodb": "*",
+        "phpoffice/phpspreadsheet": "^5"
+    }
+}
